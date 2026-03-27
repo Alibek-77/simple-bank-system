@@ -64,6 +64,7 @@ try:
     bank.add_account(acc2)
     bank.add_account(acc3)
     bank.add_account(acc4)
+    bank.add_account(acc4)
     print(bank.transfer('Sultan','Alibek',200))
     print(bank.find_account('Alibek'))
     print(bank.find_account('Aisuly'))
